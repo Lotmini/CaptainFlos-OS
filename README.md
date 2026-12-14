@@ -7,11 +7,11 @@ The public release, changelog, and roadmap hub for **CaptainFlos OS™**, the wo
 | | |
 |---|---|
 | **Product** | CaptainFlos OS™ · Reference Implementation v1.0 |
-| **Imprint** | **Lotmini Research** — Hong Kong SAR China. Unincorporated independent systems research lab; **no corporate suffix** (no Ltd., Inc., or LLC) |
+| **Imprint** | **Lotmini Research** (`HKG`) — Unincorporated independent systems research lab; **no corporate suffix** (no Ltd., Inc., or LLC) |
 | **Author / owner** | James Lokman (*Lokman S. L. Man*) — [ORCID 0009-0006-9131-6546](https://orcid.org/0009-0006-9131-6546) |
 | **Core operating cycle** | **J. Lokman's STCC Loop™** — See → Think → Care → Commit |
 | **Release status** | **Active pre-release `v0.1`** |
-| **Commercial launch target** | **1 January 2027** — Notion Marketplace · Gumroad |
+| **Commercial launch target** | **1 January 2027** (`v1.0` General Availability) |
 | **This repository** | Public release & announcement surface only — see [Scope Notice](#4-scope-notice) |
 
 ---
