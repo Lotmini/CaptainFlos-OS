@@ -75,7 +75,7 @@ If a single citation entry point is required, cite the author's ORCID record: [0
 |---|---|---|---|
 | Public reservation | `v0.1.0-pre` | **Live** — this repository, Monograph Series #01–#03 parity | December 2026 |
 | Pre-release hardening | `v0.1.x` | In progress — gate hardening, license gate, observability | 2026 → 2027 |
-| **Commercial release** | **`v1.0`** | **Target: 1 January 2027** — Notion Marketplace · Gumroad | 2027-01-01 |
+| **Commercial release** | **`v1.0`** | **Target: 1 January 2027** — General Availability | 2027-01-01 |
 
 Version history lives in [`CHANGELOG.md`](CHANGELOG.md). Roadmap items are announced here first and shipped publicly on the date above; nothing in this repository is a delivery guarantee beyond the version currently tagged.
 
@@ -117,4 +117,4 @@ Suggested attribution:
 ---
 
 **Author** · James Lokman (Lokman S. L. Man) · [ORCID 0009-0006-9131-6546](https://orcid.org/0009-0006-9131-6546)
-**Imprint** · Lotmini Research, Hong Kong SAR China
+**Imprint** · Lotmini Research (HKG)
