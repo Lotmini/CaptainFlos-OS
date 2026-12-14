@@ -1,0 +1,87 @@
+# NOTICE
+
+**CaptainFlos OS™ — Public Release Hub**
+
+Copyright © 2026 **James Lokman** (*Lokman S. L. Man*) · ORCID [0009-0006-9131-6546](https://orcid.org/0009-0006-9131-6546)
+**Lotmini Research**, Hong Kong SAR China
+
+Lotmini Research is an unincorporated independent systems research laboratory. It carries **no
+corporate suffix** — it is not a limited company, incorporated entity, or LLC.
+
+---
+
+## 1. Copyright — All Rights Reserved
+
+**All rights reserved.**
+
+This repository — including its README, changelog, roadmap, notice, and all surrounding
+documentation — is a public **announcement and release-information surface**. Publication of
+information here does **not** place it in the public domain and does **not** grant any licence.
+
+**No open-source licence is granted on this repository.** There is deliberately no MIT, Apache,
+BSD, GPL, or Creative Commons licence file here. Specifically, and without limitation, no
+permission is granted to:
+
+- copy, reproduce, publish, or redistribute the contents of this repository;
+- prepare derivative works from it;
+- use it, in whole or in part, for commercial purposes;
+- sublicense or sell it;
+- use it to train, fine-tune, or evaluate machine-learning models, embeddings, or datasets.
+
+Commercial licensing, implementation access, and partnership enquiries are handled separately —
+open an issue on this repository to start that conversation.
+
+## 2. Scope of this repository
+
+This repository contains **no** product source code, workspace schemas, database definitions,
+runtime prompts, internal operating specifications, or customer data. The commercial
+**CaptainFlos OS™** codebase and its workspace schemas remain private and are not licensed by
+anything in this repository.
+
+## 3. Trademark carve-out
+
+The following marks are trademarks of **James Lokman** and are reserved:
+
+- **CaptainFlos OS™**
+- **STCC Loop™**
+- **J. Lokman's STCC Loop™**
+- **Lotmini STCC™**
+
+Nothing in this repository grants any right to use these marks as the branding of any product,
+service, or derivative work, or to imply endorsement, affiliation, or official status.
+
+The core operating-cycle marks are filed as **compound marks**. They are never abbreviated to a
+bare four-letter acronym, and they are never claimed in standalone or decomposed form.
+
+**Captain Flora** (nickname: **Flora**) is the sheltered in-product Chief-of-Staff avatar of
+CaptainFlos OS™. It is an interface persona, **not a standalone mark**, carries **zero ™**, and is
+never presented outside CaptainFlos OS™.
+
+Uniform endorsement line across shells: **“Powered by STCC Loop™”**.
+
+## 4. Relationship to the Monograph Series
+
+The architecture referenced in this repository is specified product-agnostically in the
+**Lotmini Research Systems Monograph Series (#01–#03)**, published on Zenodo:
+
+| # | Work | Deposit |
+|---|---|---|
+| 01 | J. Lokman's STCC Loop — Trademark & Provenance Monograph | [doi:10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986) |
+| 02 | The True Dual-Engine Autonomous Project Management Model | [doi:10.5281/zenodo.25138177](https://doi.org/10.5281/zenodo.25138177) |
+| 03 | Self-Reinforcing Dual-Engine CRM Architecture | [doi:10.5281/zenodo.25138283](https://doi.org/10.5281/zenodo.25138283) |
+
+Those monographs are separately published under **CC BY 4.0** at their own deposits, and that
+licence applies to the monograph texts only — **not** to this repository. The trademark marks
+above are excepted from that CC BY grant as well: a copyright licence never grants trademark
+rights.
+
+## 5. Suggested attribution
+
+> Lokman, J. (2026). *CaptainFlos OS™ — Reference Implementation v1.0* (Powered by STCC Loop™).
+> Lotmini Research. https://github.com/Lotmini/CaptainFlos-OS
+
+---
+
+**Author** · James Lokman · ORCID [0009-0006-9131-6546](https://orcid.org/0009-0006-9131-6546)
+**Imprint** · Lotmini Research, Hong Kong SAR China
+**Contact** · lokman@lotmini.com
