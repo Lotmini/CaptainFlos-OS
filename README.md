@@ -59,7 +59,7 @@ The architecture is specified **product-agnostically** in the Lotmini Research S
 
 | # | Monograph | Version | DOI |
 |---|---|---|---|
-| **01** | J. Lokman's STCC Loop — Trademark & Provenance Monograph | 5.0 | [10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986) |
+| **01** | J. Lokman's STCC Loop™ — Trademark & Provenance Monograph | 5.0 | [10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986) |
 | **02** | The True Dual-Engine Autonomous Project Management Model | 5.0 | [10.5281/zenodo.25138177](https://doi.org/10.5281/zenodo.25138177) |
 | **03** | Self-Reinforcing Dual-Engine CRM Architecture | 4.0 | [10.5281/zenodo.25138283](https://doi.org/10.5281/zenodo.25138283) |
 

@@ -18,7 +18,7 @@ versioning tracks the public release surface, not the private codebase.
   objects with any private working tree.
 - **Canonical reference index** — direct links to the Lotmini Research Systems Monograph Series
   repository and all three Zenodo deposits:
-  - Monograph **#01** — *J. Lokman's STCC Loop — Trademark & Provenance Monograph* v5.0 —
+  - Monograph **#01** — *J. Lokman's STCC Loop™ — Trademark & Provenance Monograph* v5.0 —
     [10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986)
   - Monograph **#02** — *The True Dual-Engine Autonomous Project Management Model* v5.0 —
     [10.5281/zenodo.25138177](https://doi.org/10.5281/zenodo.25138177)
