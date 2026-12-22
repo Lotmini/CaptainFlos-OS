@@ -9,7 +9,7 @@ versioning tracks the public release surface, not the private codebase.
 ## [v0.1.0-pre] — December 2026
 
 **Status:** Active pre-release · public reservation build
-**Target:** commercial `v1.0` on **1 January 2027** (Notion Marketplace · Gumroad)
+**Target:** commercial `v1.0` in **January 2027** (Notion Marketplace · Gumroad) — see you in January 2027
 
 ### Added
 
@@ -27,8 +27,8 @@ versioning tracks the public release surface, not the private codebase.
 - **Dual-Engine architecture summary** — Engine 1 deterministic `Flow Pulse` telemetry with
   `PPP` / `Thermal-PPP` CRM telemetry at zero AI token cost; Engine 2 scope-locked
   **STCC Loop™** governance piloted by the sheltered Chief-of-Staff avatar **Captain Flora**.
-- **Release status and roadmap** — pre-release `v0.1` published, commercial `v1.0` locked to
-  1 January 2027.
+- **Release status and roadmap** — pre-release `v0.1` published, commercial `v1.0` targeted for
+  January 2027 (no fixed day).
 - **Trademark and copyright policy** — `NOTICE` recording All Rights Reserved copyright plus a
   trademark carve-out covering **STCC Loop™**, **J. Lokman's STCC Loop™**, **Lotmini STCC™**,
   and **CaptainFlos OS™**. No open-source license is granted on this repository.

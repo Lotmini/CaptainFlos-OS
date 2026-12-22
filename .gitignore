@@ -51,3 +51,12 @@ __pycache__/
 venv/
 .pytest_cache/
 .mypy_cache/
+
+# ---- Publication surface (Scope Notice) ----
+# This repository publishes text only: HTML shells, video, and image assets stay out.
+*.html
+*.htm
+*.mp4
+*.png
+*.jpg
+*.jpeg
