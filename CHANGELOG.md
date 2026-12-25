@@ -14,7 +14,7 @@ versioning tracks the public release surface, not the private codebase.
   (Version 1.4, 2026-12-26) added to the canonical reference index. Hosted in the monograph
   repository at tag [`monograph-05-v1.4`](https://github.com/Lotmini/lotmini-research-monographs/tree/monograph-05-v1.4):
   [`monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf`](https://github.com/Lotmini/lotmini-research-monographs/blob/monograph-05-v1.4/monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf).
-  Zenodo DOI **pending** — backfilled here and in the README reference table once minted.
+  Zenodo DOI [`10.5281/zenodo.25639588`](https://doi.org/10.5281/zenodo.25639588) — concept DOI `10.5281/zenodo.25639587`.
 
 ---
 

@@ -53,7 +53,7 @@ Engine 1 telemetry triggers severity-gated Engine 2 interventions. Every Engine 
 
 ## 2. Canonical references
 
-The architecture is specified **product-agnostically** in the Lotmini Research Systems Monograph Series, each volume deposited on Zenodo with a permanent DOI. This product is its Reference Implementation v1.0. Monograph **#05** (Version 1.4) was released in the monograph repository on 2026-12-26; its Zenodo deposit is staged and the DOI is backfilled once minted.
+The architecture is specified **product-agnostically** in the Lotmini Research Systems Monograph Series, each volume deposited on Zenodo with a permanent DOI. This product is its Reference Implementation v1.0. Monograph **#05** (Version 1.4) was released in the monograph repository on 2026-12-26 and deposited on Zenodo at [10.5281/zenodo.25639588](https://doi.org/10.5281/zenodo.25639588) (concept DOI 10.5281/zenodo.25639587).
 
 📚 **Monograph repository:** [github.com/Lotmini/lotmini-research-monographs](https://github.com/Lotmini/lotmini-research-monographs)
 
@@ -62,7 +62,7 @@ The architecture is specified **product-agnostically** in the Lotmini Research S
 | **01** | J. Lokman's STCC Loop™ — Trademark & Provenance Monograph | 5.0 | [10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986) |
 | **02** | The True Dual-Engine Autonomous Project Management Model | 5.0 | [10.5281/zenodo.25138177](https://doi.org/10.5281/zenodo.25138177) |
 | **03** | Self-Reinforcing Dual-Engine CRM Architecture | 4.0 | [10.5281/zenodo.25138283](https://doi.org/10.5281/zenodo.25138283) |
-| **05** | The 7 North Star Documents & Dual-Dimension MoP Kernel | 1.4 | *Zenodo DOI pending* — [PDF](https://github.com/Lotmini/lotmini-research-monographs/blob/monograph-05-v1.4/monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf) |
+| **05** | The 7 North Star Documents & Dual-Dimension MoP Kernel | 1.4 | [10.5281/zenodo.25639588](https://doi.org/10.5281/zenodo.25639588) · [PDF](https://github.com/Lotmini/lotmini-research-monographs/blob/main/monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf) |
 
 > **Reading order.** #01 defines the core state machine and its trademark provenance. #02 extends it into the two-engine workspace architecture. #03 closes the loop with the self-reinforcing CRM substrate. #05 specifies the sheltered 7 North Star Documents relational documentary architecture and the Dual-Dimension MoP Kernel (Mixture of Philosophers × Mixture of Perspectives) that powers it.
 
