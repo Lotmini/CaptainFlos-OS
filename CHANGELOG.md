@@ -6,6 +6,18 @@ versioning tracks the public release surface, not the private codebase.
 
 ---
 
+## [Unreleased] — Monograph #05 reference
+
+### Added
+
+- **Canonical reference #05** — *The 7 North Star Documents & Dual-Dimension MoP Kernel*
+  (Version 1.4, 2026-12-26) added to the canonical reference index. Hosted in the monograph
+  repository at tag [`monograph-05-v1.4`](https://github.com/Lotmini/lotmini-research-monographs/tree/monograph-05-v1.4):
+  [`monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf`](https://github.com/Lotmini/lotmini-research-monographs/blob/monograph-05-v1.4/monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf).
+  Zenodo DOI **pending** — backfilled here and in the README reference table once minted.
+
+---
+
 ## [v0.1.0-pre] — December 2026
 
 **Status:** Active pre-release · public reservation build

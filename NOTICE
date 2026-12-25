@@ -62,13 +62,14 @@ Uniform endorsement line across shells: **“Powered by STCC Loop™”**.
 ## 4. Relationship to the Monograph Series
 
 The architecture referenced in this repository is specified product-agnostically in the
-**Lotmini Research Systems Monograph Series (#01–#03)**, published on Zenodo:
+**Lotmini Research Systems Monograph Series (#01–#03, #05)**, published on Zenodo:
 
 | # | Work | Deposit |
 |---|---|---|
 | 01 | J. Lokman's STCC Loop™ — Trademark & Provenance Monograph | [doi:10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986) |
 | 02 | The True Dual-Engine Autonomous Project Management Model | [doi:10.5281/zenodo.25138177](https://doi.org/10.5281/zenodo.25138177) |
 | 03 | Self-Reinforcing Dual-Engine CRM Architecture | [doi:10.5281/zenodo.25138283](https://doi.org/10.5281/zenodo.25138283) |
+| 05 | The 7 North Star Documents & Dual-Dimension MoP Kernel (Version 1.4) | Zenodo deposit staged — DOI pending |
 
 Those monographs are separately published under **CC BY 4.0** at their own deposits, and that
 licence applies to the monograph texts only — **not** to this repository. The trademark marks

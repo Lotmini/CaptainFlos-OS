@@ -53,7 +53,7 @@ Engine 1 telemetry triggers severity-gated Engine 2 interventions. Every Engine 
 
 ## 2. Canonical references
 
-The architecture is specified **product-agnostically** in the Lotmini Research Systems Monograph Series, each volume deposited on Zenodo with a permanent DOI. This product is its Reference Implementation v1.0.
+The architecture is specified **product-agnostically** in the Lotmini Research Systems Monograph Series, each volume deposited on Zenodo with a permanent DOI. This product is its Reference Implementation v1.0. Monograph **#05** (Version 1.4) was released in the monograph repository on 2026-12-26; its Zenodo deposit is staged and the DOI is backfilled once minted.
 
 📚 **Monograph repository:** [github.com/Lotmini/lotmini-research-monographs](https://github.com/Lotmini/lotmini-research-monographs)
 
@@ -62,8 +62,9 @@ The architecture is specified **product-agnostically** in the Lotmini Research S
 | **01** | J. Lokman's STCC Loop™ — Trademark & Provenance Monograph | 5.0 | [10.5281/zenodo.25137986](https://doi.org/10.5281/zenodo.25137986) |
 | **02** | The True Dual-Engine Autonomous Project Management Model | 5.0 | [10.5281/zenodo.25138177](https://doi.org/10.5281/zenodo.25138177) |
 | **03** | Self-Reinforcing Dual-Engine CRM Architecture | 4.0 | [10.5281/zenodo.25138283](https://doi.org/10.5281/zenodo.25138283) |
+| **05** | The 7 North Star Documents & Dual-Dimension MoP Kernel | 1.4 | *Zenodo DOI pending* — [PDF](https://github.com/Lotmini/lotmini-research-monographs/blob/monograph-05-v1.4/monographs/05-7-north-star-documents-dual-dimension-mop-kernel-v1.4.pdf) |
 
-> **Reading order.** #01 defines the core state machine and its trademark provenance. #02 extends it into the two-engine workspace architecture. #03 closes the loop with the self-reinforcing CRM substrate.
+> **Reading order.** #01 defines the core state machine and its trademark provenance. #02 extends it into the two-engine workspace architecture. #03 closes the loop with the self-reinforcing CRM substrate. #05 specifies the sheltered 7 North Star Documents relational documentary architecture and the Dual-Dimension MoP Kernel (Mixture of Philosophers × Mixture of Perspectives) that powers it.
 
 If a single citation entry point is required, cite the author's ORCID record: [0009-0006-9131-6546](https://orcid.org/0009-0006-9131-6546).
 
@@ -73,7 +74,7 @@ If a single citation entry point is required, cite the author's ORCID record: [0
 
 | Track | Version | Status | Window |
 |---|---|---|---|
-| Public reservation | `v0.1.0-pre` | **Live** — this repository, Monograph Series #01–#03 parity | December 2026 |
+| Public reservation | `v0.1.0-pre` | **Live** — this repository, Monograph Series #01–#03 · #05 parity | December 2026 |
 | Pre-release hardening | `v0.1.x` | In progress — gate hardening, license gate, observability | 2026 → 2027 |
 | **Commercial release** | **`v1.0`** | **Target: January 2027** — General Availability | 2027-01 |
 
